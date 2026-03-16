@@ -1,6 +1,6 @@
 # --------------------------------------------------------
 # Installation der BIKE-Datenbank fuer MySQL
-# Edwin Schicker,Februar 2013
+# Edwin Schicker, Februar 2013
 # --------------------------------------------------------
 
 

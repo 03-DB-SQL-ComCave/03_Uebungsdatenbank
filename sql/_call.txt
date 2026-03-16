@@ -1,0 +1,6 @@
+
+-- Initialisierung
+source sql\01_initDB.sql
+
+-- Queries
+source sql\02_SQL_SELECTs.sql
